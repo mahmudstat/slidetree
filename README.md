@@ -8,6 +8,8 @@ A collapsible, movable slide menu for reveal.js presentations rendered with Quar
 
 ## Demo
 
+**[Try the live demo](https://www.thinkermahmud.com/slidetree/)** ([source](example.qmd)).
+
 The demo is `index.html`, rendered from `example.qmd`. After changing the extension, run `quarto render example.qmd` and commit the result.
 
 ## Installing
