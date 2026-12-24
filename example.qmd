@@ -1,0 +1,35 @@
+---
+title: "Slidetree Example"
+subtitle: "Open the menu (bottom left) or press m"
+format:
+  revealjs:
+    navigation-mode: vertical
+    slide-number: c/t
+    output-file: index.html
+revealjs-plugins:
+  - slidetree
+---
+
+# Getting Started
+
+## Installation
+
+```bash
+quarto add mahmudstat/slidetree
+```
+
+## Setup
+
+Add `slidetree` under `revealjs-plugins`.
+
+# Features
+
+## Collapsible sections
+
+Click a level-1 heading in the menu to show or hide its slides.
+
+## Movable menu
+
+Tap the switch button on the right to open the menu on that side. The one on the left brings it back.
+
+# A section without sub-slides
