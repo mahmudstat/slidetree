@@ -93,10 +93,16 @@ window.RevealSlideTree = window.RevealSlideTree || function () {
     reveal.appendChild(probe);
 
     const clear = c => !c || c === 'transparent' || /^rgba\(.*,\s*0\)$/.test(c);
+    // A theme may paint a solid colour or only a gradient; for a gradient, use its last colour.
     const bg = [reveal.closest('.reveal-viewport'), document.body, document.documentElement]
       .filter(Boolean)
-      .map(el => getComputedStyle(el).backgroundColor)
-      .find(c => !clear(c)) || 'rgb(255, 255, 255)';
+      .map(el => {
+        const style = getComputedStyle(el);
+        if (!clear(style.backgroundColor)) return style.backgroundColor;
+        const stops = style.backgroundImage.match(/rgba?\([^)]*\)/g) || [];
+        return stops.filter(c => !clear(c)).pop();
+      })
+      .find(Boolean) || 'rgb(255, 255, 255)';
     const text = getComputedStyle(reveal).color;
     const accent = getComputedStyle(probe.querySelector('a')).color;
     const h2 = getComputedStyle(probe.querySelector('h2'));
