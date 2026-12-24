@@ -22,6 +22,14 @@ quarto add mahmudstat/slidetree
 
 Add `slidetree` under `revealjs-plugins`.
 
+## Updating
+
+```bash
+quarto update mahmudstat/slidetree
+```
+
+Then render your `qmd` files again.
+
 # Features
 
 ## Collapsible sections
