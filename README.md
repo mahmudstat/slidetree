@@ -18,6 +18,14 @@ The demo is `index.html`, rendered from `example.qmd`. After changing the extens
 quarto add mahmudstat/slidetree
 ```
 
+## Updating
+
+```bash
+quarto update mahmudstat/slidetree
+```
+
+This pulls the latest version and overwrites your local `_extensions/mahmudstat/slidetree` folder. Then render your `qmd` files again.
+
 ## Using
 
 ```yaml
